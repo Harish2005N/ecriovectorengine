@@ -1,0 +1,7 @@
+INFO:     Started server process [21397]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8123 (Press CTRL+C to quit)
+[Vector Search Engine] initialized dim=50 vectors=400001
+INFO:     127.0.0.1:49534 - "GET / HTTP/1.1" 200 OK
+INFO:     Shutting down

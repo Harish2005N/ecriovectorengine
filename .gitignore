@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+dataset/raw/*.zip
+dataset/raw/*.zip.part
+dataset/raw/*.txt
+.env
+backend.log frontend.log backend.pid frontend.pid
+frontend/dist
+frontend/node_modules
+results/benchmarks/*.csv
+results/benchmarks/*.json
+results/charts/*.png
+.venv/
+dataset/processed/
